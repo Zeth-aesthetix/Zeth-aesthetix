@@ -1,21 +1,29 @@
 Zeth Aesthetix
 
-Building a stronger body, mind, and future.
+SELF-MADE • SELF-TAUGHT • SELF-DISCIPLINED
+
+════════════════════════════════
+
+Building strength.
+Building discipline.
+Building the future.
+
+════════════════════════════════
 
 ⚔️ Self Improvement
 🏋️ Strength Training
 📈 Entrepreneurship
-🎯 Discipline & Growth
+🎯 Personal Growth
 
-«Every day is another opportunity to become stronger than yesterday.»
+════════════════════════════════
 
-Current Focus
+Current Mission
 
-- Building muscle & strength
-- Growing online businesses
-- Learning new skills
-- Becoming the best version of myself
+→ Forge a stronger physique
+→ Build valuable skills
+→ Create financial freedom
+→ Become the best version of myself
 
----
+════════════════════════════════
 
 "Discipline over motivation."
