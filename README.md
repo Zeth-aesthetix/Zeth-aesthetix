@@ -1,16 +1,21 @@
-## Hi there 👋
+Zeth Aesthetix
 
-<!--
-**Zeth-aesthetix/Zeth-aesthetix** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building a stronger body, mind, and future.
 
-Here are some ideas to get you started:
+⚔️ Self Improvement
+🏋️ Strength Training
+📈 Entrepreneurship
+🎯 Discipline & Growth
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+«Every day is another opportunity to become stronger than yesterday.»
+
+Current Focus
+
+- Building muscle & strength
+- Growing online businesses
+- Learning new skills
+- Becoming the best version of myself
+
+---
+
+"Discipline over motivation."
